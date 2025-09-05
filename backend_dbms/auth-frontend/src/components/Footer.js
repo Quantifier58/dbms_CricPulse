@@ -32,7 +32,7 @@ const Footer = () => {
         <footer style={footerStyle}>
             &copy; 2023 Cricket World Cup
             <a
-                href="https://github.com/your-github-repo"
+                href="https://github.com/LED-0102/Project_DBMS"
                 style={githubLinkStyle}
                 target="_blank"
                 rel="noopener noreferrer"
